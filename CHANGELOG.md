@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5
+
+- Turn mouse-wheel zoom off by default. View → Mouse Wheel Zoom remains available; explicitly saved preferences are respected. No other application behavior changes.
+
 ## 0.4
 
 - Add optional streaming for rewrite and translation, enabled by default for new API setups. Collect output until completion, reject interrupted/truncated streams, and retain Cancel API Request. Allow 10-minute inactivity and one-hour resource timeouts.

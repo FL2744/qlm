@@ -1,14 +1,14 @@
 {
-  "release": "0.4",
-  "date": "2026-11-19",
+  "release": "0.5",
+  "date": "2026-12-04",
   "os": "26.6.2",
   "architecture": "arm64",
   "build": "Swift 5 language mode; macOS 15 deployment target; arm64 + x86_64",
   "tests": "Full --self-test passed, including streaming completion and truncation, offline HTML/JS/JSON formatting, rendered HTML paste and source switching, symmetric margins, long AI insertion, all nine format labels, images, printing, and LaTeX.",
   "notarization": {
-    "id": "3279df7b-039e-4804-b5e2-439371905aca",
-    "message": "Processing complete",
-    "status": "Accepted"
+    "id": "3ac65a24-4e77-4329-90ed-454fd65841e0",
+    "status": "Accepted",
+    "message": "Processing complete"
   },
   "distribution_checks": [
     "codesign --verify --deep --strict passed",
@@ -17,13 +17,11 @@
   ],
   "runtime_limits": "Intel and macOS 15 not runtime-tested; no arbitrary HTML fidelity, AI quality, accessibility, or large-file benchmark claims",
   "screenshots": "Historical 0.1 captures retained and explicitly identified in report; 0.4 title-bar indicator checked in native window capture.",
-  "bundle_build": "18",
-  "archive_sha256": "6e7393932a88731961fbedad638cd8afd83849413ecfcb738df88ccb1fd341f6",
+  "bundle_build": "19",
+  "archive_sha256": "09cfdf8a41ce94ac85ae219c84cc89e9e23fdaf65ec1f1ab332c4adc2792b6d2",
   "manual_checks": [
-    "Pretty-print Source menu opened a read-only formatted JavaScript preview without changing the fixture source",
-    "Document type indicator inspected in generated native window capture",
-    "Compact API Settings layout inspected in native app"
+    "No UI changes in 0.5; prior 0.4 inspection evidence retained in repository history."
   ],
   "icon": "Opaque white foreground, black background, group shadow retained, foreground translucency disabled; native Assets.car and legacy ICNS compiled with actool",
-  "source_commit": "5a97cca14e12c64430df8741fb80781d5f9635b6"
+  "change": "Only application-code change: default mouse-wheel zoom to off; saved explicit preferences remain respected."
 }

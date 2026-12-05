@@ -4,7 +4,7 @@
 
 A small space for words. A native macOS editor for writing, plain text, and pages you can edit directly.
 
-**[Download qlm 0.4](https://github.com/FL2744/qlm/releases/tag/v0.4)** · macOS 15+ · Apple silicon and Intel
+**[Download qlm 0.5](https://github.com/FL2744/qlm/releases/tag/v0.5)** · macOS 15+ · Apple silicon and Intel
 
 Technical paper: [PDF](paper/qlm.pdf) · [LaTeX](paper/qlm.tex) · [Markdown](paper/qlm.md) · [Source bundle](paper/Source.zip)
 
@@ -14,7 +14,7 @@ qlm starts with an ordinary text document. Add a picture and it becomes a self-c
 
 ## Install
 
-Download `qlm-v0.4-macOS-universal.zip` from [Releases](https://github.com/FL2744/qlm/releases/latest), unzip it, and drag `qlm.app` to Applications. The release is Developer ID signed, notarized by Apple, and stapled. Both architectures are included in one app. Optional checksums are provided with the release.
+Download `qlm-v0.5-macOS-universal.zip` from [Releases](https://github.com/FL2744/qlm/releases/latest), unzip it, and drag `qlm.app` to Applications. The release is Developer ID signed, notarized by Apple, and stapled. Both architectures are included in one app. Optional checksums are provided with the release.
 
 The app requires **macOS 15 or later**. It has been exercised on the development Mac's macOS 26; macOS 15 and Intel hardware have not been runtime-tested. There is no automatic updater or update notification system.
 
@@ -29,7 +29,7 @@ The app requires **macOS 15 or later**. It has been exercised on the development
 - **Format → Options** contains automatic, right-to-left, and left-to-right writing direction. Arabic and mixed-direction text use the native macOS text system.
 - The black title strip shows the current document type in lowercase gray text at the upper right.
 - Matching side margins stay fixed while resizing or zooming. **View → Wrap to Page** optionally caps the writing width; otherwise it follows the window.
-- **⌘+ / ⌘− / ⌘0** zoom in, zoom out, and reset. Mouse wheel zoom can be disabled in View; Option-wheel scrolls. Trackpad scrolling and pinch zoom are supported.
+- **⌘+ / ⌘− / ⌘0** zoom in, zoom out, and reset. Mouse wheel zoom is off by default and can be enabled in View; Option-wheel scrolls. Trackpad scrolling and pinch zoom are supported.
 - Open Recent retains the latest 30 files. Standard save, undo, revert, find, and unsaved-document handling use AppKit's document architecture. Saves are explicit.
 
 Files larger than **32 MiB (33,554,432 bytes)** are rejected before opening. qlm is not a streaming editor for huge datasets; long lines, dense HTML, large images, and complex imported documents can still be expensive below that limit.

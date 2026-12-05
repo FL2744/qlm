@@ -6,7 +6,7 @@ final class WritingScrollView: NSScrollView {
     override var intrinsicContentSize: NSSize { NSSize(width: NSView.noIntrinsicMetric, height: NSView.noIntrinsicMetric) }
     var onZoom: ((CGFloat) -> Void)?
     static let mouseWheelZoomKey = "mouseWheelZoomEnabled"
-    static var mouseWheelZoomEnabled: Bool { UserDefaults.standard.object(forKey: mouseWheelZoomKey) as? Bool ?? true }
+    static var mouseWheelZoomEnabled: Bool { UserDefaults.standard.object(forKey: mouseWheelZoomKey) as? Bool ?? false }
     static func zoomDelta(delta: CGFloat, precise: Bool, modifiers: NSEvent.ModifierFlags, enabled: Bool = true) -> CGFloat? {
         guard enabled, delta != 0, !modifiers.contains(.option), (!precise || modifiers.contains(.command)) else { return nil }
         return precise ? max(-0.1, min(0.1, delta * 0.005)) : (delta > 0 ? 0.1 : -0.1)
