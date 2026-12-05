@@ -23,5 +23,6 @@
     "No UI changes in 0.5; prior 0.4 inspection evidence retained in repository history."
   ],
   "icon": "Opaque white foreground, black background, group shadow retained, foreground translucency disabled; native Assets.car and legacy ICNS compiled with actool",
-  "change": "Only application-code change: default mouse-wheel zoom to off; saved explicit preferences remain respected."
+  "change": "Only application-code change: default mouse-wheel zoom to off; saved explicit preferences remain respected.",
+  "source_commit": "d7fc671b7649b03d0c77d86a1c6c8a69240ea5bf"
 }
