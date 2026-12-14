@@ -10,8 +10,6 @@ Technical paper: [PDF](paper/qlm.pdf) · [LaTeX](paper/qlm.tex) · [Markdown](pa
 
 qlm starts with an ordinary text document. Add a picture and it becomes a self-contained HTML file. Open an HTML page to edit its rendered text, then switch to source when you want the markup. There is no project setup, account requirement, or website build system.
 
-![A page with an embedded image and Arabic text open in qlm.](paper/figures/02-rendered-html.png)
-
 ## Install
 
 Download `qlm-v0.5-macOS-universal.zip` from [Releases](https://github.com/FL2744/qlm/releases/latest), unzip it, and drag `qlm.app` to Applications. The release is Developer ID signed, notarized by Apple, and stapled. Both architectures are included in one app. Optional checksums are provided with the release.
